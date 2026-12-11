@@ -24,6 +24,30 @@
           "value": "记录 Pascalian 多项式在有理数域上的偶数下标不可约性猜想。原文定义的多项式族在零下标处给出单位。"
         }
       },
+      "review": {
+        "boundary_cases": "At the zero index the sum has a single term, the constant one. At the upper summation endpoint the exponent is zero. Every odd index falls outside the evenness premise.",
+        "correspondence": {
+          "conclusion": "The formal conclusion asserts irreducibility of the defined rational polynomial at every admitted index. A unit at index zero refutes this assertion.",
+          "correspondence": "The sum over the first successor many natural numbers runs from zero through the polynomial index. Natural subtraction and division in this range give the required difference and floor.",
+          "definitions": "The first page defines each coefficient by choosing the integer part of half the difference between the polynomial index and the summation index. The same difference is the power of the indeterminate.",
+          "hypotheses": "The index is a natural number and the implication assumes evenness. The generating series on page eight explicitly includes zero as an index of the family.",
+          "reviewer": "site-review-7kOuYsUVycKUEvj9rjNhpv59l0y_jWI4uTbz9DD0bXw",
+          "scope": "The target is Levens’s standalone irreducibility conjecture. The final paragraph of Section Seven repeats this question and also calls for a separate classification of Galois groups.",
+          "source_statement": "Owen Levens states in Conjecture Six dot Three on page twenty that the Pascalian polynomial is irreducible over the rationals for every even index."
+        },
+        "dependencies": "The target imports Mathlib and defines the Pascalian polynomial locally. It uses the standard finite sum, binomial coefficient, evenness and irreducibility definitions.",
+        "domains": "Indices and exponents are nonnegative integers. The binomial coefficients are computed in the natural numbers and embedded as constants in the polynomial ring over the rationals.",
+        "evidence": {
+          "audit_sha256": "625d7a3b8ba1a923c3e6dbd258eb76efaa21733946ad5f33ffa03190699109f7",
+          "owner_pull_request": 1,
+          "proposal_sha256": "20575cdbd385873417f3cbff5a43ee9f09f3c93b502a2d598f312930815b276b"
+        },
+        "nonvacuity": "Zero and two are examples of indices satisfying evenness. Zero suffices to falsify the universal irreducibility claim because the polynomial at that index is a unit.",
+        "preparer": "site-publication-4ece6813bc9a27fb694c626399ef1a2be46b7077",
+        "reviewer": "site-review-7kOuYsUVycKUEvj9rjNhpv59l0y_jWI4uTbz9DD0bXw",
+        "source_sha256": "2771c08dc4bf02c1321889bf9e9b26ad2d5ff21b6cb008c5b5ceab7bcfae82a7",
+        "target_digest": "cead3aa15271a137fe82faeacd3f9d0b674dd756178de7fe970a4f972cc7bee9"
+      },
       "source": {
         "authors": [
           "Owen Levens"
@@ -34,7 +58,7 @@
         "revision": "4ece6813bc9a27fb694c626399ef1a2be46b7077",
         "sha256": "2771c08dc4bf02c1321889bf9e9b26ad2d5ff21b6cb008c5b5ceab7bcfae82a7"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "cead3aa15271a137fe82faeacd3f9d0b674dd756178de7fe970a4f972cc7bee9"
     }
   }
