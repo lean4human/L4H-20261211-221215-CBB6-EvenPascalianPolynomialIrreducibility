@@ -9,5 +9,33 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-221215-CBB6-EvenPascalianPolynomialIrreducibility",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "For each nonnegative integer $n$, define the Pascalian polynomial\n\n$$P_n(z)=\\sum_{k=0}^{n}\\binom{n}{\\left\\lfloor (n-k)/2\\right\\rfloor}z^{n-k}.$$\n\nLevens conjectures that $P_n(z)$ is irreducible in $\\mathbb{Q}[z]$ for every even $n$.\n\nThe generating series in the paper starts at index zero. At this index, $P_0(z)=1$, a unit in $\\mathbb{Q}[z]$. Thus the conjecture as written has the counterexample $n=0$.",
+          "title": "Irreducibility of even-indexed Pascalian polynomials",
+          "value": "Records the conjecture on irreducibility over the rational numbers for every even index of the Pascalian polynomials. The zero index in the paper's family gives a unit."
+        },
+        "zh": {
+          "statement": "对每个非负整数 $n$，定义 Pascalian 多项式\n\n$$P_n(z)=\\sum_{k=0}^{n}\\binom{n}{\\left\\lfloor (n-k)/2\\right\\rfloor}z^{n-k}.$$\n\nLevens 猜想，对每个偶数 $n$，$P_n(z)$ 在 $\\mathbb{Q}[z]$ 中不可约。\n\n原文的生成级数从零下标开始。此时 $P_0(z)=1$，它是 $\\mathbb{Q}[z]$ 的单位。因此按原文量词，$n=0$ 是该猜想的反例。",
+          "title": "偶数下标 Pascalian 多项式的不可约性",
+          "value": "记录 Pascalian 多项式在有理数域上的偶数下标不可约性猜想。原文定义的多项式族在零下标处给出单位。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Owen Levens"
+        ],
+        "locator": "Section Six, subsection One, Conjecture Six dot Three, page twenty.",
+        "path": "README.md",
+        "prior_credit": "Owen Levens proposed the conjecture and defined the Pascalian polynomials in the same paper.",
+        "revision": "4ece6813bc9a27fb694c626399ef1a2be46b7077",
+        "sha256": "2771c08dc4bf02c1321889bf9e9b26ad2d5ff21b6cb008c5b5ceab7bcfae82a7"
+      },
+      "state": "preparing",
+      "target_digest": "cead3aa15271a137fe82faeacd3f9d0b674dd756178de7fe970a4f972cc7bee9"
+    }
+  }
 }
